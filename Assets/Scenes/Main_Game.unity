@@ -128,7 +128,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1856935}
-  - component: {fileID: 1856934}
+  - component: {fileID: 1856936}
   m_Layer: 0
   m_Name: ScoringGO
   m_TagString: Untagged
@@ -136,18 +136,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1856934
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1856933}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6ebb433870dd1de4cbead8a18e5a6321, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!4 &1856935
 Transform:
   m_ObjectHideFlags: 0
@@ -163,6 +151,18 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1856936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1856933}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aced72e8de6f99248a0693a4649e300f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Scorecard
 --- !u!1 &4190700
 GameObject:
   m_ObjectHideFlags: 0
@@ -483,9 +483,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: SixB
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreSixes
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1018,10 +1018,10 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1775103560}
+      addedObject: {fileID: 1775103561}
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1775103564}
+      addedObject: {fileID: 1775103562}
   m_SourcePrefab: {fileID: 100100000, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
 --- !u!1 &295081761
 GameObject:
@@ -1033,7 +1033,7 @@ GameObject:
   m_Component:
   - component: {fileID: 295081764}
   - component: {fileID: 295081763}
-  - component: {fileID: 295081762}
+  - component: {fileID: 295081765}
   m_Layer: 0
   m_Name: DiceCheck
   m_TagString: Untagged
@@ -1041,28 +1041,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &295081762
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 295081761}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b09f0a465658fad41ab79ab7b24c6919, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  D1N: 0
-  D2N: 0
-  D3N: 0
-  D4N: 0
-  D5N: 0
-  CS1: 1
-  CS2: 1
-  CS3: 1
-  CS4: 1
-  Throw: 0
 --- !u!65 &295081763
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1099,6 +1077,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &295081765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 295081761}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de84e34572005d4438fcad809e6b9428, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DiceFaceReader
+  die1Face: 0
+  die2Face: 0
+  die3Face: 0
+  die4Face: 0
+  die5Face: 0
+  holdSlotAvailable1: 1
+  holdSlotAvailable2: 1
+  holdSlotAvailable3: 1
+  holdSlotAvailable4: 1
+  throwCount: 0
 --- !u!1 &319127644
 GameObject:
   m_ObjectHideFlags: 0
@@ -1182,9 +1182,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: Yahtzee
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreYahtzee
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1394,9 +1394,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: End
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: QuitGame
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1685,9 +1685,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: SmallStr
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreSmallStraight
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1818,9 +1818,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: Ne
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: OpenRules
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1951,9 +1951,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: ThKind
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreThreeOfAKind
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2119,10 +2119,10 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 651209956}
+      addedObject: {fileID: 651209958}
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 651209957}
+      addedObject: {fileID: 651209959}
   m_SourcePrefab: {fileID: 100100000, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
 --- !u!1 &523947416
 GameObject:
@@ -2703,9 +2703,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: AcesB
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreAces
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -2758,7 +2758,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
   m_PrefabInstance: {fileID: 507255069}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &651209956
+--- !u!114 &651209958
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2767,12 +2767,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 651209955}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2282a08c28c1a2441abca02d5bc70717, type: 3}
+  m_Script: {fileID: 11500000, guid: 0d79787c72ef06e4799031c6db0841cc, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
-  Tx: 0
-  Tz: 0
---- !u!114 &651209957
+  m_EditorClassIdentifier: Assembly-CSharp::DiceHoldController
+--- !u!114 &651209959
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -2781,9 +2779,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 651209955}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: eff9cecb03199a4488e38a5853535c12, type: 3}
+  m_Script: {fileID: 11500000, guid: 86cf75cd6d712c2449d32914357ab172, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
+  m_EditorClassIdentifier: Assembly-CSharp::DiceRoller
 --- !u!1 &705507993
 GameObject:
   m_ObjectHideFlags: 0
@@ -2994,9 +2992,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: FrKind
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreFourOfAKind
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3049,7 +3047,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
   m_PrefabInstance: {fileID: 918494918}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &770799774
+--- !u!114 &770799775
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3058,10 +3056,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 770799773}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: eff9cecb03199a4488e38a5853535c12, type: 3}
+  m_Script: {fileID: 11500000, guid: 0d79787c72ef06e4799031c6db0841cc, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &770799778
+  m_EditorClassIdentifier: Assembly-CSharp::DiceHoldController
+--- !u!114 &770799776
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -3070,11 +3068,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 770799773}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2282a08c28c1a2441abca02d5bc70717, type: 3}
+  m_Script: {fileID: 11500000, guid: 86cf75cd6d712c2449d32914357ab172, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
-  Tx: 0
-  Tz: 0
+  m_EditorClassIdentifier: Assembly-CSharp::DiceRoller
 --- !u!1001 &793487531
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3161,6 +3157,133 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 527451609}
   m_SourcePrefab: {fileID: 100100000, guid: c29eef52a3658834f8a9037d11fe7c0a, type: 3}
+--- !u!1 &810000001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 810000002}
+  - component: {fileID: 810000003}
+  - component: {fileID: 810000004}
+  m_Layer: 0
+  m_Name: Fill Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &810000002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810000001}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.0713402, y: 0.9285075, z: -0.266245, w: 0.2487928}
+  m_LocalPosition: {x: 0, y: 3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 32, y: 150, z: 0}
+--- !u!108 &810000003
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810000001}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 1
+  m_Color: {r: 0.78, g: 0.84, b: 0.92, a: 1}
+  m_Intensity: 0.35
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 10, y: 10}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!114 &810000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 810000001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
 --- !u!1 &872042364
 GameObject:
   m_ObjectHideFlags: 0
@@ -3244,9 +3367,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: ThreeB
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreThrees
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3621,10 +3744,10 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 770799774}
+      addedObject: {fileID: 770799775}
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 770799778}
+      addedObject: {fileID: 770799776}
   m_SourcePrefab: {fileID: 100100000, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
 --- !u!1 &921053137
 GameObject:
@@ -4154,7 +4277,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
   m_PrefabInstance: {fileID: 2013373426}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1147349334
+--- !u!114 &1147349335
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -4163,10 +4286,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1147349333}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: eff9cecb03199a4488e38a5853535c12, type: 3}
+  m_Script: {fileID: 11500000, guid: 0d79787c72ef06e4799031c6db0841cc, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &1147349338
+  m_EditorClassIdentifier: Assembly-CSharp::DiceHoldController
+--- !u!114 &1147349336
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -4175,11 +4298,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1147349333}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2282a08c28c1a2441abca02d5bc70717, type: 3}
+  m_Script: {fileID: 11500000, guid: 86cf75cd6d712c2449d32914357ab172, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
-  Tx: 0
-  Tz: 0
+  m_EditorClassIdentifier: Assembly-CSharp::DiceRoller
 --- !u!1 &1223235130
 GameObject:
   m_ObjectHideFlags: 0
@@ -4342,9 +4463,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: TwoB
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreTwos
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4554,9 +4675,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: Chan
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreChance
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -4687,9 +4808,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: FiveB
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreFives
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -5137,7 +5258,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
   m_PrefabInstance: {fileID: 1633784908420634427}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1469160033
+--- !u!114 &1469160038
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -5146,10 +5267,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1469160032}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: eff9cecb03199a4488e38a5853535c12, type: 3}
+  m_Script: {fileID: 11500000, guid: 0d79787c72ef06e4799031c6db0841cc, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &1469160037
+  m_EditorClassIdentifier: Assembly-CSharp::DiceHoldController
+--- !u!114 &1469160039
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -5158,11 +5279,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1469160032}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2282a08c28c1a2441abca02d5bc70717, type: 3}
+  m_Script: {fileID: 11500000, guid: 86cf75cd6d712c2449d32914357ab172, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
-  Tx: 0
-  Tz: 0
+  m_EditorClassIdentifier: Assembly-CSharp::DiceRoller
 --- !u!1 &1505053086
 GameObject:
   m_ObjectHideFlags: 0
@@ -5483,9 +5602,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: FourB
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreThrees
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -5696,7 +5815,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
   m_PrefabInstance: {fileID: 202009839}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1775103560
+--- !u!114 &1775103561
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -5705,10 +5824,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1775103559}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: eff9cecb03199a4488e38a5853535c12, type: 3}
+  m_Script: {fileID: 11500000, guid: 0d79787c72ef06e4799031c6db0841cc, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &1775103564
+  m_EditorClassIdentifier: Assembly-CSharp::DiceHoldController
+--- !u!114 &1775103562
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -5717,11 +5836,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1775103559}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2282a08c28c1a2441abca02d5bc70717, type: 3}
+  m_Script: {fileID: 11500000, guid: 86cf75cd6d712c2449d32914357ab172, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
-  Tx: 0
-  Tz: 0
+  m_EditorClassIdentifier: Assembly-CSharp::DiceRoller
 --- !u!1 &1955149036
 GameObject:
   m_ObjectHideFlags: 0
@@ -5805,9 +5922,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: FH
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreFullHouse
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -6153,10 +6270,10 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1147349334}
+      addedObject: {fileID: 1147349335}
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1147349338}
+      addedObject: {fileID: 1147349336}
   m_SourcePrefab: {fileID: 100100000, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
 --- !u!1 &2103908053
 GameObject:
@@ -6478,9 +6595,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1856934}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: LargeStr
+      - m_Target: {fileID: 1856936}
+        m_TargetAssemblyTypeName: Scorecard, Assembly-CSharp
+        m_MethodName: ScoreLargeStraight
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -6646,138 +6763,11 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1469160033}
+      addedObject: {fileID: 1469160038}
     - targetCorrespondingSourceObject: {fileID: 1633784907141487281, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1469160037}
+      addedObject: {fileID: 1469160039}
   m_SourcePrefab: {fileID: 100100000, guid: df7fae802c8eb9f49b385e8fc65bc4c0, type: 3}
---- !u!1 &810000001
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 810000002}
-  - component: {fileID: 810000003}
-  - component: {fileID: 810000004}
-  m_Layer: 0
-  m_Name: Fill Light
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!108 &810000003
-Light:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 810000001}
-  m_Enabled: 1
-  serializedVersion: 13
-  m_Type: 1
-  m_Color: {r: 0.78, g: 0.84, b: 0.92, a: 1}
-  m_Intensity: 0.35
-  m_Range: 10
-  m_SpotAngle: 30
-  m_InnerSpotAngle: 21.80208
-  m_CookieSize2D: {x: 10, y: 10}
-  m_Shadows:
-    m_Type: 0
-    m_Resolution: -1
-    m_CustomResolution: -1
-    m_Strength: 1
-    m_Bias: 0.05
-    m_NormalBias: 0.4
-    m_NearPlane: 0.2
-    m_CullingMatrixOverride:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-    m_UseCullingMatrixOverride: 0
-  m_Cookie: {fileID: 0}
-  m_DrawHalo: 0
-  m_Flare: {fileID: 0}
-  m_RenderMode: 0
-  m_CullingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_RenderingLayerMask: 1
-  m_Lightmapping: 4
-  m_LightShadowCasterMode: 0
-  m_AreaSize: {x: 1, y: 1}
-  m_BounceIntensity: 1
-  m_ColorTemperature: 6570
-  m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
-  m_UseBoundingSphereOverride: 0
-  m_UseViewFrustumForShadowCasterCull: 1
-  m_ForceVisible: 0
-  m_ShapeRadius: 0
-  m_ShadowAngle: 0
-  m_LightUnit: 1
-  m_LuxAtDistance: 1
-  m_EnableSpotReflector: 1
---- !u!4 &810000002
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 810000001}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0.0713402, y: 0.9285075, z: -0.266245, w: 0.2487928}
-  m_LocalPosition: {x: 0, y: 3, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 32, y: 150, z: 0}
---- !u!114 &810000004
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 810000001}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
-  m_UsePipelineSettings: 1
-  m_AdditionalLightsShadowResolutionTier: 2
-  m_CustomShadowLayers: 0
-  m_LightCookieSize: {x: 1, y: 1}
-  m_LightCookieOffset: {x: 0, y: 0}
-  m_SoftShadowQuality: 0
-  m_RenderingLayersMask:
-    serializedVersion: 0
-    m_Bits: 1
-  m_ShadowRenderingLayersMask:
-    serializedVersion: 0
-    m_Bits: 1
-  m_Version: 4
-  m_LightLayerMask: 1
-  m_ShadowLayerMask: 1
-  m_RenderingLayers: 1
-  m_ShadowRenderingLayers: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

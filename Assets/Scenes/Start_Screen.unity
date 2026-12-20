@@ -1574,7 +1574,7 @@ GameObject:
   - component: {fileID: 2073720398}
   - component: {fileID: 2073720397}
   - component: {fileID: 2073720396}
-  - component: {fileID: 2073720399}
+  - component: {fileID: 2073720400}
   m_Layer: 5
   m_Name: Button
   m_TagString: Untagged
@@ -1646,9 +1646,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2073720399}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: Log
+      - m_Target: {fileID: 2073720400}
+        m_TargetAssemblyTypeName: PlayerLogin, Assembly-CSharp
+        m_MethodName: SubmitNames
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1696,7 +1696,7 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2073720394}
   m_CullTransparentMesh: 0
---- !u!114 &2073720399
+--- !u!114 &2073720400
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1705,13 +1705,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 2073720394}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 94ee594b4716e8142b9dc06c421aa8ba, type: 3}
+  m_Script: {fileID: 11500000, guid: 9d0432bfdf20e1948980480b52feafc4, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: 
-  Pl1: 
-  Pl2: 
-  T1: {fileID: 713428199}
-  T2: {fileID: 641141408}
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerLogin
+  player1Name: 
+  player2Name: 
+  player1NameField: {fileID: 713428199}
+  player2NameField: {fileID: 641141408}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
