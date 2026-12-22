@@ -5,7 +5,7 @@ A 3D dice-based strategy game inspired by the classic Yahtzee game, developed us
 
 ## Gameplay
 
-The game uses six physics-driven dice. Players can hold selected dice and reroll the remaining dice, with a maximum of three throws per turn.
+The game uses five physics-driven dice. Players can hold selected dice and reroll the remaining dice, with a maximum of three throws per turn.
 
 Players score points by selecting combinations based on the dice results.
 

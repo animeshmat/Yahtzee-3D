@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
@@ -12,7 +11,6 @@ public class RulesOverlay : MonoBehaviour
 
     Camera gameCamera;
     AudioListener gameListener;
-    EventSystem gameEvents;
     GameObject scorecard;
     bool cursorWasVisible;
     CursorLockMode cursorWasLocked;
@@ -49,7 +47,20 @@ public class RulesOverlay : MonoBehaviour
         }
 
         Show(0);
+        UseRulesEventSystemWhenAlone();
         PauseGameTable();
+    }
+
+    void UseRulesEventSystemWhenAlone()
+    {
+        if (SceneManager.sceneCount > 1)
+            return;
+
+        foreach (GameObject root in gameObject.scene.GetRootGameObjects())
+        {
+            if (root.name == "EventSystem")
+                root.SetActive(true);
+        }
     }
 
     void PauseGameTable()
@@ -65,15 +76,6 @@ public class RulesOverlay : MonoBehaviour
             gameListener = cam.GetComponent<AudioListener>();
             if (gameListener != null)
                 gameListener.enabled = false;
-        }
-
-        foreach (EventSystem events in FindObjectsByType<EventSystem>(FindObjectsSortMode.None))
-        {
-            if (events.gameObject.scene == rulesScene)
-                continue;
-
-            gameEvents = events;
-            gameEvents.enabled = false;
         }
 
         foreach (Canvas board in FindObjectsByType<Canvas>(FindObjectsSortMode.None))
@@ -102,8 +104,6 @@ public class RulesOverlay : MonoBehaviour
             gameCamera.enabled = true;
         if (gameListener != null)
             gameListener.enabled = true;
-        if (gameEvents != null)
-            gameEvents.enabled = true;
         if (scorecard != null)
             scorecard.SetActive(true);
     }
