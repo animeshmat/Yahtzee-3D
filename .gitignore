@@ -1,20 +1,172 @@
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Bb]uild/
-[Bb]uilds/
-[Ll]ogs/
-[Uu]ser[Ss]ettings/
+
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Ll]og/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+
+# -----------------------------------------------------
+# GENERATED BUILDS
+# -----------------------------------------------------
+
+/[Bb]uild/
+/[Bb]uilds/
+/[Ww]ebGL[Bb]uild/
+/[Ww]eb[Bb]uild/
+/[Ww]indows[Bb]uild/
+/[Ww]indows[Bb]uilds/
+/[Rr]elease/
+/[Rr]eleases/
+/[Dd]ist/
+/[Dd]istribution/
+
+
+# -----------------------------------------------------
+# UNITY BACKUP AND DEBUG OUTPUT
+# -----------------------------------------------------
+
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
+
+*.log
+*.tmp
+*.bak
+*.backup
+*.orig
+*.old
+*.temp
+*.dmp
+*.stackdump
+*.pdb
+*.mdb
+
+sysinfo.txt
+mono_crash.*
+tmpinst-dir.stamp
+crashlytics-build.properties
+
+
+# -----------------------------------------------------
+# VISUAL STUDIO
+# -----------------------------------------------------
 
 .vs/
-.idea/
-.vscode/
 
 *.csproj
+*.unityproj
 *.sln
-*.user
+*.slnx
 *.suo
-*.tmp
+*.user
+*.userprefs
 *.pidb
 *.booproj
-*.svclog
+*.svd
+*.opendb
+*.VC.db
+*.sdf
+*.cache
+
+
+# -----------------------------------------------------
+# VISUAL STUDIO CODE
+# -----------------------------------------------------
+
+.vscode/
+
+
+# -----------------------------------------------------
+# JETBRAINS RIDER / OTHER IDEs
+# -----------------------------------------------------
+
+.idea/
+.gradle/
+.consulo/
+
+*.DotSettings.user
+*.iml
+*.iws
+*.ipr
+
+
+# -----------------------------------------------------
+# UNITY GENERATED ASSET METADATA
+# -----------------------------------------------------
+
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+
+# -----------------------------------------------------
+# PROFILER AND PERFORMANCE DATA
+# -----------------------------------------------------
+
+*.data
+*.raw
+*.memsnap
+*.snap
+*.trace
+
+
+# -----------------------------------------------------
+# BUILD PACKAGES AND ARCHIVES
+# -----------------------------------------------------
+
+*.apk
+*.aab
+*.obb
+*.app
+*.exe
+*.msi
+*.unitypackage
+
+
+# -----------------------------------------------------
+# OPERATING SYSTEM GENERATED FILES
+# -----------------------------------------------------
+
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+
+# -----------------------------------------------------
+# PROJECT-SPECIFIC LOCAL OUTPUT
+# -----------------------------------------------------
+
+/[Ss]creenshots/[Rr]aw/
+/[Vv]ideos/
+/[Tt]est[Rr]esults/
+/[Bb]uild[Rr]eports/
+/[Aa]rtifacts/
+
+
+# -----------------------------------------------------
+# GIT MERGE BACKUP FILES
+# -----------------------------------------------------
+
+*.orig
+*.rej
+
+
+# -----------------------------------------------------
+# ESSENTIAL UNITY PROJECT FILES
+# DO NOT IGNORE:
+#
+# Assets/
+# Packages/
+# ProjectSettings/
+# README.md
+# .gitignore
+#
+# All normal Unity asset .meta files must be committed.
+# -----------------------------------------------------
